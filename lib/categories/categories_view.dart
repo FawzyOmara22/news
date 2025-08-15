@@ -15,7 +15,7 @@ class CategoriesView extends StatelessWidget {
           Text('Good Morning\nHere is Some News For You',style: Theme.of(context).textTheme.titleLarge,),
           Expanded(
             child: ListView.separated(
-              padding: EdgeInsets.only(top: 16),
+             padding: EdgeInsets.only(top: 16),
               itemBuilder: (_,index)=>CategoryItem(CategoryModel.categories[index]),
               separatorBuilder: (_,_)=>SizedBox(height: 16,), 
               itemCount: CategoryModel.categories.length))
