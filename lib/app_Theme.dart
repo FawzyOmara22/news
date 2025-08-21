@@ -2,11 +2,9 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class AppTheme {
-
   static const Color black = Color(0xff171717);
   static const Color white = Color(0xffffffff);
   static const Color grey = Color(0xffA0A0A0);
-
 
   static ThemeData lightTheme = ThemeData();
 
@@ -20,20 +18,35 @@ class AppTheme {
         fontSize: 20,
         fontWeight: FontWeight.w500,
         color: white,
-      )
+      ),
     ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: black,
+        foregroundColor: white,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(8),
+        ),
+      ),
+    ),
+    
     textTheme: TextTheme(
       titleLarge: TextStyle(
         fontSize: 24,
         fontWeight: FontWeight.w500,
         color: white,
       ),
-        titleMedium: TextStyle(
+      labelLarge: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.bold,
+        color: white,
+      ),
+      titleMedium: TextStyle(
         fontSize: 16,
         fontWeight: FontWeight.bold,
         color: white,
       ),
-        titleSmall: TextStyle(
+      titleSmall: TextStyle(
         fontSize: 14,
         fontWeight: FontWeight.w500,
         color: white,
@@ -42,8 +55,7 @@ class AppTheme {
         fontSize: 12,
         fontWeight: FontWeight.w500,
         color: grey,
-      )
-    )
-
+      ),
+    ),
   );
 }

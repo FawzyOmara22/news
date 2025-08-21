@@ -9,11 +9,21 @@ class CategoryModel {
     required this.imageName,
   });
 
-  static List<CategoryModel>categories = [
-    CategoryModel(id: '', name: 'Science', imageName: 'science'),
-    CategoryModel(id: '', name: 'Sport', imageName: 'sport'),
-    CategoryModel(id: '', name: 'Science', imageName: 'science'),
-    CategoryModel(id: '', name: 'Sport', imageName: 'sport'),
-    CategoryModel(id: '', name: 'Science', imageName: 'science'),
+  static List<CategoryModel> categories = [
+    CategoryModel(id: 'general', name: 'General', imageName: 'General'),
+    CategoryModel(id: 'sports', name: 'Sport', imageName: 'Sport'),
+    CategoryModel(id: 'business', name: 'Busniess', imageName: 'Busniess'),
+    CategoryModel(
+      id: 'entertainment',
+      name: 'Entertainment',
+      imageName: 'entertainment',
+    ),
+    CategoryModel(id: 'health', name: 'Health', imageName: 'health'),
+    CategoryModel(id: 'science', name: 'Science', imageName: 'science'),
+    CategoryModel(
+      id: 'technology',
+      name: 'Technology',
+      imageName: 'technology',
+    ),
   ];
 }

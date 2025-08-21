@@ -1,18 +1,17 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:news/models/source_model.dart';
+import 'package:news/models/sources_request/source.dart';
 
 class TabItem extends StatelessWidget {
-  TabItem({required this.source,required this.isSelected});
-   SourceModel source;
-   bool isSelected;
+  TabItem({required this.source, required this.isSelected});
+  Source source;
+  bool isSelected;
 
   @override
   Widget build(BuildContext context) {
     TextTheme textTheme = Theme.of(context).textTheme;
-    return Text(source.name,
-    style:isSelected?
-      textTheme.titleMedium:
-       textTheme.titleSmall, );
+    return Text(
+      source.name ?? '',
+      style: isSelected ? textTheme.titleMedium : textTheme.titleSmall,
+    );
   }
 }
